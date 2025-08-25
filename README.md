@@ -23,4 +23,4 @@ This project fetches Bitcoin price data using the **CoinGecko API**, processes i
 1. Clone the repository:
    ```bash
    git clone https://github.com/your-username/bitcoin-price-tracker.git
-   cd bitcoin-price-tracker
+   cd bitcoin-price-trend
